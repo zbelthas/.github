@@ -23,6 +23,23 @@ Our whitepapers are available also at (https://docs.zbelthas.com) and decentrali
 
 ---
 
+## 🔑 Check what you download
+
+Every Zbelthas that we publish is signed with one key. This is its fingerprint:
+
+`fb5480d32b82199010de82023553af163d1f8c3be9475c466349e2174f85c630`
+
+The same number stands on https://zbelthas.com, on https://github.com/zbelthas
+and in Zbelthas itself (Settings, at the bottom). If two of them are not the same,
+do not open what you downloaded.
+
+How to check a file before you open it, in two minutes:
+<https://github.com/zbelthas/.github/blob/main/CHECK_THE_DOWNLOAD.md>
+
+Latest version signed with this key: none yet.
+
+---
+
 ## 🤝 Support the Project
 Zbelthas is built by a small team committed to real security and privacy. If you believe in what we're building, you can support our development:
 
